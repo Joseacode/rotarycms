@@ -1,0 +1,27 @@
+{
+  "kind": "singleType",
+  "collectionName": "home_texts",
+  "info": {
+    "singularName": "home-text",
+    "pluralName": "home-texts",
+    "displayName": "Home Text"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Frase_Inspiracional": {
+      "type": "string"
+    },
+    "Linea1": {
+      "type": "string"
+    },
+    "Linea2": {
+      "type": "string"
+    },
+    "Linea3": {
+      "type": "string"
+    }
+  }
+}
